@@ -10,7 +10,7 @@
 
 ## 2. Resume PDF
 - **Status:** ✅ **Active & Connected**
-- **File location:** `public/Senthuran_Arulselvam_Resume.pdf` (206 KB)
+- **File location:** `public/Senthuran_Arulselvam_CV.pdf`
 - Connected to **Download Resume** buttons in both Hero and About sections with `target="_blank"` and `download` attributes.
 
 ---

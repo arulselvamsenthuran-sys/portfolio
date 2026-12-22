@@ -94,7 +94,7 @@ const About = () => {
               className="btn btn-primary about__resume-btn"
               target="_blank"
               rel="noopener noreferrer"
-              download="Senthuran_Arulselvam_Resume.pdf"
+              download={personalInfo.cvFilename}
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"

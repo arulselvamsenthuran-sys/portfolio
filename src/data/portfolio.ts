@@ -4,6 +4,8 @@
 // ============================================================
 
 // ── Personal Information ────────────────────────────────────
+const cvFilename = 'Senthuran_Arulselvam_CV.pdf';
+
 export const personalInfo = {
   name: 'Senthuran Arulselvam',
   shortName: 'Senthuran',
@@ -24,7 +26,8 @@ export const personalInfo = {
     'I am a third-year Computer Engineering undergraduate at the University of Sri Jayewardenepura, passionate about building practical software solutions through full-stack development and modern technologies.',
   // Actual file on disk: profile.jpeg
   profileImage: '/images/profile.jpeg',
-  resumePath: '/Senthuran_Arulselvam_Resume.pdf',
+  cvFilename,
+  resumePath: `/${cvFilename}`,
 };
 
 // ── Education ───────────────────────────────────────────────

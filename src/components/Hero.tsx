@@ -77,7 +77,7 @@ const Hero = () => {
               className="btn btn-primary"
               target="_blank"
               rel="noopener noreferrer"
-              download="Senthuran_Arulselvam_Resume.pdf"
+              download={personalInfo.cvFilename}
             >
               {/* Download icon */}
               <svg
